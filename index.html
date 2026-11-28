@@ -174,7 +174,7 @@
   /* ---------- pickle animation ---------- */
   .pickle{transform-origin:66px 150px;animation:bob 3.4s ease-in-out infinite}
   @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
-  .lid{transform-box:fill-box;transform-origin:center top;animation:blink 5.6s infinite}
+  .lid{transform-box:fill-box;transform-origin:center top;transform:scaleY(0);animation:blink 5.6s infinite}
   .lid.b{animation-delay:.05s}
   @keyframes blink{
     0%,92%{transform:scaleY(0)}
@@ -426,9 +426,11 @@
             <rect x="256" y="40" width="12" height="6" rx="3" fill="#fff" opacity=".95"/>
             <rect x="266" y="56" width="24" height="6" rx="3" fill="#f2f7fa"/>
             <rect x="272" y="52" width="14" height="6" rx="3" fill="#f2f7fa"/>
-            <rect x="262" y="74" width="8" height="12" fill="#b9cf8e"/>
-            <rect x="278" y="70" width="7" height="16" fill="#a8c47c"/>
-            <rect x="274" y="77" width="14" height="9" fill="#cfe0a6"/>
+            <rect x="249" y="70" width="10" height="16" fill="#c2d2da"/>
+            <rect x="261" y="64" width="9" height="22" fill="#b3c6d0"/>
+            <rect x="272" y="73" width="11" height="13" fill="#c8d6dd"/>
+            <rect x="285" y="67" width="8" height="19" fill="#bccdd6"/>
+            <g fill="#eaf3f8" opacity=".85"><rect x="252" y="73" width="2" height="2"/><rect x="263" y="68" width="2" height="2"/><rect x="275" y="77" width="2" height="2"/><rect x="287" y="71" width="2" height="2"/></g>
             <rect x="275" y="26" width="1.5" height="58" fill="#e8eee0" opacity=".8"/>
             <rect x="245" y="54" width="60" height="1.5" fill="#e8eee0" opacity=".8"/>
             <rect x="236" y="89" width="78" height="5" fill="#e8d3ae" stroke="#d8bd93" stroke-width="1"/>
@@ -540,31 +542,34 @@
 
           <!-- chair -->
           <g aria-hidden="true">
-            <rect x="34" y="108" width="9" height="40" rx="2" fill="#b98a5e" stroke="#9c7048" stroke-width="1.2"/>
-            <rect x="34" y="144" width="58" height="7" rx="2" fill="#c7976a" stroke="#9c7048" stroke-width="1.2"/>
-            <rect x="38" y="151" width="5" height="15" fill="#9c7048"/>
-            <rect x="86" y="151" width="5" height="15" fill="#9c7048"/>
+            <rect x="33" y="102" width="10" height="46" rx="3" fill="#b98a5e" stroke="#9c7048" stroke-width="1.2"/>
+            <rect x="33" y="145" width="64" height="8" rx="2.5" fill="#c7976a" stroke="#9c7048" stroke-width="1.2"/>
+            <rect x="37" y="146" width="56" height="3" rx="1.5" fill="#e0b183"/>
+            <rect x="38" y="153" width="6" height="14" rx="1.5" fill="#9c7048"/>
+            <rect x="86" y="153" width="6" height="14" rx="1.5" fill="#9c7048"/>
           </g>
 
-          <!-- PICKLE -->
+          <!-- PICKLE: ㅍ 모양 -->
           <g class="pickle" aria-hidden="true">
-            <ellipse cx="66" cy="167" rx="26" ry="3.6" fill="#a8815a" opacity=".32"/>
-            <path d="M44 106h44v18H78v26H56v-26H44z" fill="#7cc242" stroke="#3d6b1c" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M46.5 108.5h39v4h-39z" fill="#a3d95f" opacity=".85"/>
-            <path d="M57.5 127h9v22h-9z" fill="#6bb135"/>
-            <path d="M79.5 127h9v22h-9z" fill="#6bb135"/>
+            <ellipse cx="66" cy="167" rx="28" ry="3.6" fill="#a8815a" opacity=".3"/>
+            <path d="M46 100h40v50h-11v-30h-18v30h-11z" fill="#7cc242" stroke="#3d6b1c" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="48" y="101.5" width="36" height="2.6" rx="1" fill="#a3d95f" opacity=".9"/>
+            <rect x="48" y="121" width="7" height="25" fill="#6cb236" opacity=".55"/>
+            <rect x="77" y="121" width="7" height="25" fill="#6cb236" opacity=".55"/>
+            <rect x="47" y="146" width="9" height="4" rx="1.4" fill="#5fa62c"/>
+            <rect x="76" y="146" width="9" height="4" rx="1.4" fill="#5fa62c"/>
             <!-- face -->
-            <rect x="52" y="112" width="8" height="8" rx="1.2" fill="#fff"/>
-            <rect x="72" y="112" width="8" height="8" rx="1.2" fill="#fff"/>
-            <rect x="55" y="114.5" width="3.4" height="3.4" rx=".6" fill="#2e2a24"/>
-            <rect x="75" y="114.5" width="3.4" height="3.4" rx=".6" fill="#2e2a24"/>
-            <rect class="lid" x="52" y="112" width="8" height="8" rx="1.2" fill="#7cc242"/>
-            <rect class="lid b" x="72" y="112" width="8" height="8" rx="1.2" fill="#7cc242"/>
-            <rect x="62.5" y="120.5" width="6" height="1.6" rx=".8" fill="#3d6b1c"/>
-            <rect x="46.5" y="118" width="4" height="2" rx="1" fill="#f0a49b" opacity=".8"/>
-            <rect x="81.5" y="118" width="4" height="2" rx="1" fill="#f0a49b" opacity=".8"/>
-            <!-- little leaf -->
-            <rect x="78" y="100" width="8" height="4" rx="2" fill="#8ec863"/>
+            <rect x="53" y="104" width="9" height="9" rx="1.4" fill="#fff"/>
+            <rect x="70" y="104" width="9" height="9" rx="1.4" fill="#fff"/>
+            <rect x="55.5" y="107" width="4" height="4" rx=".7" fill="#2e2a24"/>
+            <rect x="72.5" y="107" width="4" height="4" rx=".7" fill="#2e2a24"/>
+            <rect x="55.5" y="107" width="1.5" height="1.5" fill="#fff"/>
+            <rect x="72.5" y="107" width="1.5" height="1.5" fill="#fff"/>
+            <rect class="lid" x="53" y="104" width="9" height="9" rx="1.4" fill="#7cc242"/>
+            <rect class="lid b" x="70" y="104" width="9" height="9" rx="1.4" fill="#7cc242"/>
+            <rect x="62.5" y="115.5" width="7" height="1.8" rx=".9" fill="#3d6b1c"/>
+            <rect x="47.5" y="112.5" width="4" height="2.2" rx="1.1" fill="#eda49a" opacity=".85"/>
+            <rect x="80.5" y="112.5" width="4" height="2.2" rx="1.1" fill="#eda49a" opacity=".85"/>
           </g>
         </svg>
       </div>
