@@ -843,7 +843,7 @@
   function goTo(id){
     var el = document.getElementById(id);
     if (!el) return;
-    var top = el.getBoundingClientRect().top + window.pageYOffset - 58;
+    var top = el.getBoundingClientRect().top + window.pageYOffset - 74;
     window.scrollTo({ top: top, behavior: 'smooth' });
     var chip = document.querySelector('.chip[data-go="' + id + '"]');
     if (chip) setChip(chip);
