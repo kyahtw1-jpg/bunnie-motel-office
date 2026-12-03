@@ -224,6 +224,16 @@
   .go:hover{border-color:#d7c5a4;color:var(--ink)}
   .go:active{transform:scale(.99)}
   .go span{font-size:11px;color:var(--ink-3);font-weight:700}
+  .rv-sub{display:grid;gap:8px;margin-top:10px}
+  @media (min-width:640px){ .rv-sub{grid-template-columns:repeat(2,1fr)} }
+  .rv-sub .row{
+    display:flex;align-items:center;gap:7px;flex-wrap:wrap;
+    border:1px dashed var(--line);border-radius:11px;padding:8px 11px;
+    background:var(--card-2);font-size:11.5px;color:var(--ink-2);line-height:1.45;
+  }
+  .rv-sub .row .pip{width:7px;height:7px;border-radius:2.5px;flex:none}
+  .rv-sub .row b{font-size:12px;font-weight:750;color:var(--ink)}
+  .rv-sub .row em{font-style:normal;color:#417a17;font-weight:750}
 
   /* ---------- schedule ---------- */
   .next{
@@ -467,7 +477,7 @@
               <rect x="203" y="67" width="5" height="4"/><rect x="212" y="67" width="5" height="4"/>
             </g>
             <rect x="229.5" y="66" width="6.5" height="5.5" fill="#7cc242"/>
-            <text x="218" y="76" font-size="4.4" fill="#a8998a" font-family="inherit" text-anchor="middle">11월</text>
+            <text x="218" y="76" font-size="4.4" fill="#a8998a" font-family="inherit" text-anchor="middle">12월</text>
           </g>
 
           <!-- corkboard (할 일) -->
@@ -596,24 +606,24 @@
     <!-- ============ REVIEWS ============ -->
     <div class="sec-head" id="reviews">
       <h2><span class="ico">📊</span>리뷰 관리 현황</h2>
-      <span class="meta">2026-11-28 10:07 기준</span>
+      <span class="meta">2026-12-02 21:09 점검 기준</span>
     </div>
     <section class="card pop-in" aria-labelledby="reviews">
       <div class="grid">
         <div class="rv">
           <div class="who"><span class="pip" style="background:#e94b6b"></span>여기어때</div>
-          <div class="fig"><span class="num">1,439</span><span class="cnt">건</span></div>
+          <div class="fig"><span class="num">1,444</span><span class="cnt">건</span></div>
           <div class="star"><span class="s">★</span> 8.9</div>
-          <p class="st">2026년 긍정 리뷰 자동 답글 중<br>보류 건 확인 대기</p>
-          <span class="badge wait"><span class="d"></span>확인 대기</span>
+          <p class="st">2026년 긍정 리뷰 답글 100% 완료<br>과거 백로그는 별도 관리</p>
+          <span class="badge ok"><span class="d"></span>답글 완료</span>
           <a class="go" href="https://ad.goodchoice.kr" target="_blank" rel="noopener noreferrer">마케팅센터 열기 <span>↗</span></a>
         </div>
         <div class="rv">
           <div class="who"><span class="pip" style="background:#6a4dd6"></span>야놀자</div>
-          <div class="fig"><span class="num">2,330</span><span class="cnt">건</span></div>
+          <div class="fig"><span class="num">2,332</span><span class="cnt">건</span></div>
           <div class="star"><span class="s">★</span> 4.4</div>
-          <p class="st">미답변 2건<br>2차 인증 대기</p>
-          <span class="badge wait"><span class="d"></span>인증 대기</span>
+          <p class="st">2026-10-19 이후 미답변 0건<br>과거 백로그는 별도 관리</p>
+          <span class="badge ok"><span class="d"></span>답글 완료</span>
           <a class="go" href="https://account.yanolja.biz" target="_blank" rel="noopener noreferrer">파트너센터 열기 <span>↗</span></a>
         </div>
         <div class="rv">
@@ -624,6 +634,10 @@
           <span class="badge ok"><span class="d"></span>정상</span>
           <a class="go" href="https://partner.coolstay.co.kr" target="_blank" rel="noopener noreferrer">파트너센터 열기 <span>↗</span></a>
         </div>
+      </div>
+      <div class="rv-sub">
+        <div class="row"><span class="pip" style="background:#d9483b"></span><b>아고다</b><span>2025~2026년 미답변 <em>0건</em> · 답글 14건</span></div>
+        <div class="row"><span class="pip" style="background:#2f7de1"></span><b>트립닷컴</b><span>2025~2026년 미답변 <em>0건</em> · 답글 21건</span></div>
       </div>
       <p class="note">숫자는 공개 페이지와 파트너센터에서 확인된 값이에요. 투숙객 이름·연락처·예약 내용은 이 페이지에 담지 않습니다.</p>
     </section>
@@ -647,11 +661,11 @@
       </div>
       <ul class="timeline">
         <li class="done">
-          <span class="t">10:00</span>오전 점검 — 완료
-          <p>여기어때 신규 1건(10점) 답글 등록·확인 · 꿀스테이·야놀자 신규 0건</p>
+          <span class="t">21:00</span>어젯밤 점검 — 완료
+          <p>여기어때 신규 4건 자동 답글 완료 · 꿀스테이·야놀자 신규 0건</p>
         </li>
         <li class="now">
-          <span class="t">21:00</span>저녁 점검 — 예정
+          <span class="t">10:00</span>오늘 오전 점검 — 예정
           <p>세 플랫폼 새 리뷰 확인 후, 기준에 맞는 긍정 리뷰만 자동 답글 · 나머지는 모아서 보고</p>
         </li>
       </ul>
@@ -786,9 +800,9 @@
   var bubble = document.getElementById('bubble');
   var baseLines = [
     '안녕하세요, 윤아 님!<br>오늘도 비서실 문 열었어요 🌿',
-    '여기어때 새 리뷰 1건,<br>아침 10시에 답글 달아 뒀어요.',
-    '야놀자 미답변 2건은<br>인증번호만 오면 바로 달 수 있어요.',
-    '저녁 9시에 한 번 더<br>리뷰 확인하고 올게요.',
+    '어젯밤 여기어때 새 리뷰 4건,<br>답글 달아 뒀어요.',
+    '야놀자 10월 19일 이후 미답변은<br>0건이에요. 잘 챙겨지고 있어요.',
+    '오늘도 10시·21시에<br>리뷰 확인하고 올게요.',
     '궁금한 건 방 안 소품을<br>눌러 보세요!'
   ];
   var li = 0, holdUntil = 0, linesTimer = null;
@@ -822,7 +836,7 @@
 
   /* ---------- room objects ---------- */
   var actions = {
-    reviews: function(){ say('리뷰 현황이에요.<br>10:07 기준 여기어때 <b>1,439건 · 8.9</b>', 16000, true); goTo('reviews'); },
+    reviews: function(){ say('리뷰 현황이에요.<br>여기어때 <b>1,444건 · 8.9</b> · 야놀자 <b>2,332건 · 4.4</b>', 16000, true); goTo('reviews'); },
     schedule: function(){
       var el = document.getElementById('nextCheck');
       say('매일 <b>10시 · 21시</b>에 자동으로 확인해요.<br>다음 점검은 ' + (el ? el.textContent.replace(/·.*$/,'').trim() : '10:00') + '!', 16000, true);
@@ -872,7 +886,6 @@
   /* ---------- todo ---------- */
   var TODO_KEY = 'bunnyOffice.todos.v1';
   var defaults = [
-    '야놀자 미답변 2건 인증번호 전달',
     '여기어때 보류 리뷰 처리 방향 결정',
     '객실 난방 업체 견적 비교',
     '연말연시 연휴 요금 설정 확인'
