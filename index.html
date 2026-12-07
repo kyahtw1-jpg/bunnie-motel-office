@@ -4,11 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fbf6ec">
+<meta name="theme-color" content="#fbf6ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="버니 비서실">
+<link rel="manifest" href="manifest.webmanifest">
 <title>버니모텔 비서실</title>
 <meta name="description" content="버니모텔 운영을 한 화면에서 보는 혼자 쓰는 비서실. 리뷰 현황, 자동 점검 시간표, 할 일과 메모.">
 <meta property="og:title" content="버니모텔 비서실">
 <meta property="og:description" content="리뷰 현황 · 자동 점검 · 할 일 · 메모">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6e7cd'/%3E%3Cpath d='M16 16h32v14H38v18H26V30H16z' fill='%237cc242' stroke='%233d6b1c' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -50,7 +58,7 @@
     }
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;background:var(--paper);overscroll-behavior-y:contain}
   body{
     margin:0;
     background:
@@ -63,8 +71,23 @@
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
     letter-spacing:-.01em;
+    overscroll-behavior-y:contain;
   }
   .wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+  /* 홈 화면 앱(standalone)에서 노치·홈 인디케이터에 가리지 않도록 */
+  @supports (padding:env(safe-area-inset-top)){
+    .wrap{
+      padding-top:env(safe-area-inset-top);
+      padding-bottom:calc(40px + env(safe-area-inset-bottom));
+      padding-left:calc(16px + env(safe-area-inset-left));
+      padding-right:calc(16px + env(safe-area-inset-right));
+    }
+    .chips.chips{top:env(safe-area-inset-top)}
+  }
+  @media (display-mode:standalone){
+    .top.top{padding-top:14px}
+    .wrap{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+  }
   a{color:inherit}
 
   /* ---------- top ---------- */
